@@ -3,7 +3,7 @@ import { FaPiggyBank, FaHandHoldingUsd, FaUsers, FaShieldAlt, FaMobileAlt, FaMap
 import Async from '../components/Async';
 import useFetch from '../services/useFetch';
 import bankAwareness from '../images/bank-awareness.png';
-import { BANK, IMAGES, VIDEO_URL } from '../config';
+import { BANK, IMAGES } from '../config';
 
 const services = [
   [FaPiggyBank, 'Savings and deposits', 'Savings, fixed and recurring deposits with steady returns.', '/accounts'],
